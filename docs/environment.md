@@ -15,7 +15,7 @@
 
 ## Codespaces
 
-Codespaces 只用于开发与测试。后续在 `infra/devcontainer.json` 定义 Python、uv、
+Codespaces 只用于开发与测试。项目在 `.devcontainer/devcontainer.json` 定义 Python、uv、
 Node.js 和 Playwright 浏览器依赖；密钥通过 Codespaces Secrets 提供，不写入仓库。
 
 ## 生产部署

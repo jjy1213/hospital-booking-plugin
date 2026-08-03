@@ -21,8 +21,9 @@ hospital-booking-plugin/
 ├── backend/              # FastAPI 服务
 │   ├── src/
 │   └── tests/
+├── .devcontainer/        # GitHub Codespaces 开发环境
 ├── docs/                 # 项目设计文档
-├── infra/                # devcontainer、Docker 与部署配置
+├── infra/                # Docker 与部署配置
 ├── scripts/
 ├── config/
 ├── data/                 # 本地运行时数据，不提交

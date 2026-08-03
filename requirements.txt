@@ -1,0 +1,17 @@
+# Web API
+fastapi>=0.115
+uvicorn[standard]>=0.30
+
+# Data and validation
+sqlalchemy>=2.0
+pydantic>=2.10
+pydantic-settings>=2.6
+
+# Automation and scheduling
+playwright>=1.50
+apscheduler>=3.11
+
+# Development and testing
+pytest>=8.3
+pytest-asyncio>=0.24
+httpx>=0.28

@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+.venv/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Runtime data and sensitive browser state
+data/*
+!data/.gitkeep
+logs/*
+!logs/.gitkeep
+
+# Frontend build artifacts
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

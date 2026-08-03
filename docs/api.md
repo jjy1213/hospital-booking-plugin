@@ -22,6 +22,12 @@
 | POST | `/api/v1/tasks/{task_id}/cancel` | 取消任务 |
 | GET | `/api/v1/bookings` | 查询预约记录 |
 
+## 任务状态
+
+任务创建后状态为 `pending`，后台调度器会异步执行。成功后变为 `completed` 并创建
+一条预约记录；普通 `appointment` 任务在没有号源时变为 `failed`；`snatch` 任务在
+没有号源时保持 `pending`，以便下一个轮询周期继续查询。只有 `pending` 任务可以取消。
+
 ## MCP 映射
 
 MCP 工具调用 Application 层，不调用 HTTP 路由。初始工具将与网页 API 保持

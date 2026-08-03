@@ -42,6 +42,10 @@ hospital-booking-plugin/
 `HospitalAdapter` 是访问医院网站/API 的唯一入口。每个医院独立实现适配器，
 不得让 FastAPI 路由、MCP 工具或前端直接依赖网站页面结构。
 
+当前 `demo` 适配器只操作本地示例号源，用于端到端开发和测试。调度器只调用
+Application 层的任务执行服务；接入真实医院时，应新增对应的 `HospitalAdapter`
+实现，而不是在路由或调度器中加入页面自动化逻辑。
+
 ## 部署边界
 
 - GitHub Codespaces：开发、调试与测试环境。

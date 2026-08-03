@@ -18,11 +18,13 @@ data/*
 !data/.gitkeep
 logs/*
 !logs/.gitkeep
+backend/data/
 
 # Frontend build artifacts
 frontend/node_modules/
 frontend/dist/
 frontend/.vite/
+*.tsbuildinfo
 
 # Editor and operating system files
 .vscode/
